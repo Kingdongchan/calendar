@@ -38,17 +38,18 @@ while True:
             print(i)
             calender.append(f"{month_input} {i}일")
     
-    day_input = int(input("날짜를 입력하시오: "))
+    day_input = input("날짜를 입력하시오(숫자만): ")
 
     if day_input == "종료":
         print("종료합니다.")
         break
 
-    calender_target = f"{month_input} {day_input}"
-    
-    if day_input in calender:
+    calender_target = f"{month_input} {day_input}일"
+
+    if calender_target in calender:
         memo = input("메모: ")
         for i in range(len(calender)):
             if calender[i] == calender_target:
                 calender[i] = f"{calender_target} - 메모: {memo}"
                 print("저장되었습니다.")
+                break
