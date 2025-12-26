@@ -1,4 +1,6 @@
 # 월을 입력할 수 있는 input을 만듬
+calender = []
+
 while True:
     month_input = input("월을 입력하시오: ")
 
@@ -6,7 +8,7 @@ while True:
     if month_input == "종료":
         print("종료합니다.")
         break
-    
+
     #31일까지 까지 달
     long_month = ["1월" , "3월", "5월", "7월", "8월", "10월", "12월"]
 
@@ -20,21 +22,18 @@ while True:
     if month_input in long_month:
         print(f"{month_input}")
         
-        for i in long_month:
-            for j in range(1,32):
-                print(j)
-
+        for i in range(1,32):
+            print(i)
     #30일까지 있는 달을 선택했다면
     elif month_input in short_month:
         print(f"{short_month}")
 
-        for i in short_month:
-            for j in range(1,31):
-                print(j)
+        for j in range(1,31):
+            print(j)
 
     elif month_input in feb_month:
         print(f"{month_input}")
         for i in range(1,29):
             print(i)
 
-    day_input = int(input("일을 입력하시오: "))
+    day_input = int(input("날짜를 입력하시오: "))
