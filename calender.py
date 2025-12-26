@@ -37,10 +37,15 @@ while True:
         for i in range(1,29):
             print(i)
             calender.append(f"{month_input} {i}일")
+    
     day_input = int(input("날짜를 입력하시오: "))
 
     if day_input == "종료":
         print("종료합니다.")
         break
 
-    
+    elif day_input in calender:
+        calender_write = input("메모: ")
+        for i in range(len(calender)):
+
+            calender.append(calender_write)
