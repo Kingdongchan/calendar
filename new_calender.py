@@ -35,4 +35,7 @@ while True:
     for j in range(len(calender)):
         calender_inside = calender[i]
 
-        
+        if day_input in calender_inside:
+
+            memo = input("메모: ")
+            
