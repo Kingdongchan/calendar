@@ -8,6 +8,10 @@ while True:
     if month_input == "종료":
         print("종료합니다.")
         break
+    
+    if month_input == "확인":
+        print(calender)
+        continue
 
     #31일까지 까지 달
     long_month = ["1월" , "3월", "5월", "7월", "8월", "10월", "12월"]
@@ -26,8 +30,8 @@ while True:
         day_end = 28
 
     for i in range(1,day_end+1):
-        print(f"{month_input}월 {i}일")
-        add_month = f"{month_input} {i}일"
+        print(f"{month_input} {i}일")
+        add_month = f"{month_input}월 {i}일"
         calender.append(add_month)
 
     day_input = input("날짜를 선택하세요: ")
@@ -35,15 +39,12 @@ while True:
     for j in range(len(calender)):
         calender_inside = calender[j]
 
-        if day_input in calender_inside:
+        if day_input in calender_inside and month_input in calender_inside:
 
             memo = input("메모: ")
 
-            calender_inside = f"{month_input}월 {i}일 메모 - {memo}"
-
+            calender[j] = f"{calender_inside} 메모 - {memo}"
+            break
         elif day_input == "종료":
             
             break
-
-    if month_input == "확인":
-        print(calender)
