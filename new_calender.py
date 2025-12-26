@@ -1,0 +1,19 @@
+# 월을 입력할 수 있는 input을 만듬
+calender = []
+
+while True:
+    month_input = input("월을 입력하시오: ")
+
+    #종료를 입력한다면 
+    if month_input == "종료":
+        print("종료합니다.")
+        break
+
+    #31일까지 까지 달
+    long_month = ["1월" , "3월", "5월", "7월", "8월", "10월", "12월"]
+
+    #30일까지 있는 달
+    short_month = ["4월", "6월", "9월", "11월"]
+
+    #2월달
+    feb_month = "2월"
