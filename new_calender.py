@@ -38,4 +38,12 @@ while True:
         if day_input in calender_inside:
 
             memo = input("메모: ")
+
+            calender_inside = f"{month_input} {i}일 메모 - {memo}"
+
+        elif day_input == "종료":
             
+            break
+
+    if month_input == "확인":
+        print(calender)
