@@ -24,12 +24,13 @@ while True:
         
         for i in range(1,32):
             print(i)
+            calender.append({month_input, i})
     #30일까지 있는 달을 선택했다면
     elif month_input in short_month:
         print(f"{short_month}")
 
-        for j in range(1,31):
-            print(j)
+        for i in range(1,31):
+            print(i)
 
     elif month_input in feb_month:
         print(f"{month_input}")
@@ -37,3 +38,9 @@ while True:
             print(i)
 
     day_input = int(input("날짜를 입력하시오: "))
+
+    if day_input == "종료":
+        print("종료합니다.")
+        break
+
+    elif 
