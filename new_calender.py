@@ -17,3 +17,14 @@ while True:
 
     #2월달
     feb_month = "2월"
+
+    if month_input in long_month:
+        day_end = 31
+    elif month_input in short_month:
+        day_end = 30
+    elif month_input in feb_month:
+        day_end = 28
+
+    for i in range(1,day_end+1):
+        print(f"{month_input} {i}일")
+        
