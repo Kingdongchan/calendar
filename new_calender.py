@@ -31,7 +31,7 @@ while True:
 
     for i in range(1,day_end+1):
         print(f"{month_input} {i}일")
-        add_month = f"{month_input}월 {i}일"
+        add_month = f"{month_input} {i}일"
         calender.append(add_month)
 
     day_input = input("날짜를 선택하세요: ")
