@@ -44,8 +44,11 @@ while True:
         print("종료합니다.")
         break
 
-    elif day_input in calender:
-        calender_write = input("메모: ")
+    calender_target = f"{month_input} {day_input}"
+    
+    if day_input in calender:
+        memo = input("메모: ")
         for i in range(len(calender)):
-
-            calender.append(calender_write)
+            if calender[i] == calender_target:
+                calender[i] = f"{calender_target} - 메모: {memo}"
+                print("저장되었습니다.")
